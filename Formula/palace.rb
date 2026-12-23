@@ -5,8 +5,8 @@ class Palace < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AncientiCe/palace-rs/releases/download/v0.20.18/palace-0.20.18-aarch64-apple-darwin.tar.gz"
-      sha256 "ac69a00f0bb869fc72451475f5bd9198ddcf7585825cfe4c5458bbd83f80feab"
+      url "https://github.com/AncientiCe/palace-rs/releases/download/v0.20.19/palace-0.20.19-aarch64-apple-darwin.tar.gz"
+      sha256 "e09465df29164669a2020bace3859377e3dec5b474370884fa700de188cb90f1"
     end
 
     on_intel do
@@ -16,8 +16,8 @@ class Palace < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/AncientiCe/palace-rs/releases/download/v0.20.18/palace-0.20.18-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "724b00a3b0e5a1a38ccd361300b57bc7612d84d05989a6ff487f79929fae11a3"
+      url "https://github.com/AncientiCe/palace-rs/releases/download/v0.20.19/palace-0.20.19-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "343c8affacf68fa4e94ba9a2094c06a42cddde5028958537099846a2f6214708"
     end
   end
 
